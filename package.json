@@ -1,0 +1,24 @@
+{
+  "name": "tobiofweb3-site",
+  "version": "1.0.0",
+  "description": "Demo hero landing for tobiofweb3 with simple subscribe endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "web3",
+    "landing",
+    "newsletter",
+    "express"
+  ],
+  "author": "Tobiofweb3",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.10.0",
+    "nodemailer": "^6.9.4"
+  }
+}
